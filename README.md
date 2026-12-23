@@ -1,12 +1,12 @@
 # Syed Hafiz Ali
 
-**IIT Madras BS in Data Science and Applications · AI systems and reliability research · EXIM intelligence · logistics simulation**
+**IIT Madras Data Science & AI student · IIT Guwahati CS Minor · AI systems and reliability research · EXIM intelligence · logistics simulation**
 
 I build inspectable software and research prototypes around a recurring question:
 
 > **When should an AI system be allowed to act?**
 
-My work connects evidence-gated autonomy, agent evaluation, memory governance, AI reliability, control research and document-heavy export-import workflows.
+My work connects evidence-gated autonomy, agent evaluation, memory governance, AI reliability, control research, multilingual reliability evaluation, EXIM/document intelligence, logistics simulation, and earlier full-stack software work.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/syed-hafiz-ali-066902320/">LinkedIn</a> ·
@@ -30,7 +30,7 @@ My work connects evidence-gated autonomy, agent evaluation, memory governance, A
 
 The central research question is whether an AI system should **ACT, VERIFY, REQUEST EVIDENCE, DEFER or ESCALATE** when evidence is incomplete, conflicting, stale, correlated or potentially adversarial.
 
-The work studies evidence quality, provenance, source dependence, verification failure and consequence-aware action thresholds. The EXIM domain provides the operational motivation; the research question is broader than customs or trade.
+The work studies evidence quality, provenance, source dependence, verification failure and consequence-aware action thresholds. The EXIM domain provides the operational motivation; the research question is broader than customs or trade. The repository focuses on inspectable evidence, decision traceability, verification and escalation. It is not presented as a production customs system, a deployed scanner, or a regulatory integration.
 
 The flagship repository contains synthetic benchmarks, experiment protocols, result ledgers and explicit limitations. Synthetic experiments are not presented as evidence of deployed-system safety.
 
@@ -43,12 +43,11 @@ The flagship repository contains synthetic benchmarks, experiment protocols, res
 
 ## Education
 
-- **IIT Madras BS in Data Science and Applications** — in progress.
-- **IIT Guwahati Daksh Gurukul Computer Science microcredit programme** — completed through the Masai and NSDC initiative; a separate programme from the IIT Madras degree.
+I am pursuing my **UnderGrad in AI and Data Science at IIT Madras** and have completed my **Associate Minor from IIT Guwahati in Computer Science** domain, a micro-credit programme through Daksh Gurukul in collaboration with Masai × NSDC.
 
 ## Domain experience
 
-I have sustained practical exposure to export-import and logistics operations through family-run businesses. That experience informs the document workflows, shipment-evidence problems and operational constraints explored in the EXIM portfolio. Confidential business records and customer information are not included in public research artifacts.
+I have sustained practical exposure to export-import and logistics operations working through multiple businesses. That experience informs the document workflows, shipment-evidence problems and operational constraints explored in the EXIM portfolio. Confidential business records and customer information are not included in public research artifacts.
 
 ## Manuscripts in preparation
 
